@@ -1,0 +1,18 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <!-- 検索エンジンにこの転送用ページを登録させない設定 -->
+    <meta name="robots" content="noindex">
+    <!-- 0秒後に Azure Static Web Apps の URL へ移動する。URL は配信時に Repository variable の SWA_URL で差し替える -->
+    <meta http-equiv="refresh" content="0;url=https://<your-swa-app>.azurestaticapps.net/">
+    <script>
+        // JavaScript でも転送をかける（meta refresh が効かない場合の保険）
+        window.location.href = "https://<your-swa-app>.azurestaticapps.net/";
+    </script>
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>移動しています。自動で変わらない場合は <a href="https://<your-swa-app>.azurestaticapps.net/">こちら</a> をクリックしてください。</p>
+</body>
+</html>
